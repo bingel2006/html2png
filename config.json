@@ -1,0 +1,31 @@
+{
+  "models": {
+    "ollama": {
+      "enabled": true,
+      "url": "http://localhost:11434",
+      "models": [
+        "llama2",
+        "mistral",
+        "qwen"
+      ]
+    },
+    "openai": {
+      "enabled": false,
+      "api_key": "",
+      "model": "gpt-3.5-turbo",
+      "base_url": "https://api.openai.com/v1"
+    },
+    "anthropic": {
+      "enabled": false,
+      "api_key": "",
+      "model": "claude-3-sonnet-20240229"
+    }
+  },
+  "template": {
+    "max_chars_per_page": 3000,
+    "page_width": 1200,
+    "page_height": 1600,
+    "font_size": "16px",
+    "line_height": 1.6
+  }
+}
